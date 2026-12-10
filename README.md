@@ -7,33 +7,35 @@
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="https://mliu.vercel.app"><img width="100%" alt="mliu.vercel.app: a constellation homepage with path, projects and quotes" src="assets/mliu-home.webp"></a>
-      <br /><a href="https://mliu.vercel.app"><b>mliu.vercel.app</b></a> · my homepage, drawn as a constellation of path, projects and quotes
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/mattliu-mygit/Golem"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mattliu-mygit/Golem/main/docs/images/golem-hill-climb-chat-dark.png"><img width="100%" alt="Golem: a hill-climb chat beside a judge leaderboard with 95% ranges" src="https://raw.githubusercontent.com/mattliu-mygit/Golem/main/docs/images/golem-hill-climb-chat-light.png"></picture></a>
-      <br /><a href="https://github.com/mattliu-mygit/Golem"><b>Golem</b></a> · hill-climb agent skills and judges with real experiments and leaderboards
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/mattliu-mygit/prompting-time"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mattliu-mygit/prompting-time/main/docs/images/prompting-time-chat-tools-dark.png"><img width="100%" alt="Prompting Time: a coding-agent conversation with tool steps and plugins" src="https://raw.githubusercontent.com/mattliu-mygit/prompting-time/main/docs/images/prompting-time-chat-tools-light.png"></picture></a>
-      <br /><a href="https://github.com/mattliu-mygit/prompting-time"><b>Prompting Time</b></a> · one Mac app for Codex, Claude Code and Devin conversations, with plugins
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/mattliu-mygit/whooper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mattliu-mygit/whooper/master/docs/images/whooper-review-ask-dark.png"><img width="100%" alt="Whooper: a PR review with draft comments and an Ask panel" src="https://raw.githubusercontent.com/mattliu-mygit/whooper/master/docs/images/whooper-review-ask-light.png"></picture></a>
-      <br /><a href="https://github.com/mattliu-mygit/whooper"><b>Whooper</b></a> · a PR review agent that drafts comments you choose to post
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="100%" alt="Ditto: agent chat, leaderboard, diff and cost-quality chart components" src="https://raw.githubusercontent.com/mattliu-mygit/solid-ditto/main/docs/images/ditto-hero.png"></a>
-      <br /><a href="https://github.com/mattliu-mygit/solid-ditto"><b>Ditto</b></a> · Solid 2 components for agent apps: chat, controls and charts
+    <td>
+      <table width="100%">
+        <tr>
+        <td width="50%" align="center" valign="top">
+          <a href="https://mliu.vercel.app"><img width="100%" alt="mliu.vercel.app: my homepage, a constellation of path, projects and quotes" src="assets/mliu-home.webp"></a>
+          <br /><a href="https://mliu.vercel.app"><b>mliu.vercel.app</b></a> · my homepage, a constellation of path, projects and quotes
+        </td>
+        <td width="50%" align="center" valign="top">
+          <a href="https://github.com/mattliu-mygit/Golem"><img width="100%" alt="Golem: hill-climb agent skills and judges with real experiments" src="assets/golem.webp"></a>
+          <br /><a href="https://github.com/mattliu-mygit/Golem"><b>Golem</b></a> · hill-climb agent skills and judges with real experiments
+        </td>
+        </tr>
+        <tr>
+        <td width="50%" align="center" valign="top">
+          <a href="https://github.com/mattliu-mygit/prompting-time"><img width="100%" alt="Prompting Time: one Mac app for Codex, Claude Code and Devin" src="assets/prompting-time.webp"></a>
+          <br /><a href="https://github.com/mattliu-mygit/prompting-time"><b>Prompting Time</b></a> · one Mac app for Codex, Claude Code and Devin
+        </td>
+        <td width="50%" align="center" valign="top">
+          <a href="https://github.com/mattliu-mygit/whooper"><img width="100%" alt="Whooper: PR reviews drafted by agents, posted by you" src="assets/whooper.webp"></a>
+          <br /><a href="https://github.com/mattliu-mygit/whooper"><b>Whooper</b></a> · PR reviews drafted by agents, posted by you
+        </td>
+        </tr>
+        <tr>
+        <td width="50%" align="center" valign="top">
+          <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="100%" alt="Ditto: Solid 2 components for agent apps" src="assets/ditto.webp"></a>
+          <br /><a href="https://github.com/mattliu-mygit/solid-ditto"><b>Ditto</b></a> · Solid 2 components for agent apps
+        </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
