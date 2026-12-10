@@ -7,35 +7,17 @@
     </td>
   </tr>
   <tr>
-    <td>
-      <table width="100%">
-        <tr>
-        <td width="50%" align="center" valign="top">
-          <a href="https://mliu.vercel.app"><img width="100%" alt="mliu.vercel.app: my homepage, a constellation of path, projects and quotes" src="assets/mliu-home.webp"></a>
-          <br /><a href="https://mliu.vercel.app"><b>mliu.vercel.app</b></a> · my homepage, a constellation of path, projects and quotes
-        </td>
-        <td width="50%" align="center" valign="top">
-          <a href="https://github.com/mattliu-mygit/Golem"><img width="100%" alt="Golem: hill-climb agent skills and judges with real experiments" src="assets/golem.webp"></a>
-          <br /><a href="https://github.com/mattliu-mygit/Golem"><b>Golem</b></a> · hill-climb agent skills and judges with real experiments
-        </td>
-        </tr>
-        <tr>
-        <td width="50%" align="center" valign="top">
-          <a href="https://github.com/mattliu-mygit/prompting-time"><img width="100%" alt="Prompting Time: one Mac app for Codex, Claude Code and Devin" src="assets/prompting-time.webp"></a>
-          <br /><a href="https://github.com/mattliu-mygit/prompting-time"><b>Prompting Time</b></a> · one Mac app for Codex, Claude Code and Devin
-        </td>
-        <td width="50%" align="center" valign="top">
-          <a href="https://github.com/mattliu-mygit/whooper"><img width="100%" alt="Whooper: PR reviews drafted by agents, posted by you" src="assets/whooper.webp"></a>
-          <br /><a href="https://github.com/mattliu-mygit/whooper"><b>Whooper</b></a> · PR reviews drafted by agents, posted by you
-        </td>
-        </tr>
-        <tr>
-        <td width="50%" align="center" valign="top">
-          <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="100%" alt="Ditto: Solid 2 components for agent apps" src="assets/ditto.webp"></a>
-          <br /><a href="https://github.com/mattliu-mygit/solid-ditto"><b>Ditto</b></a> · Solid 2 components for agent apps
-        </td>
-        </tr>
-      </table>
+    <td align="center">
+      <a href="https://mliu.vercel.app"><img width="49%" alt="mliu.vercel.app: my homepage" src="assets/mliu-home.webp"></a>
+      <a href="https://github.com/mattliu-mygit/Golem"><img width="49%" alt="Golem: hill-climb agent skills and judges" src="assets/golem.webp"></a>
+      <br /><sub><a href="https://mliu.vercel.app"><b>mliu.vercel.app</b></a> · my homepage &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/mattliu-mygit/Golem"><b>Golem</b></a> · hill-climb agent skills and judges</sub>
+      <br /><br />
+      <a href="https://github.com/mattliu-mygit/prompting-time"><img width="49%" alt="Prompting Time: one Mac app for coding agents" src="assets/prompting-time.webp"></a>
+      <a href="https://github.com/mattliu-mygit/whooper"><img width="49%" alt="Whooper: PR reviews drafted by agents" src="assets/whooper.webp"></a>
+      <br /><sub><a href="https://github.com/mattliu-mygit/prompting-time"><b>Prompting Time</b></a> · one Mac app for coding agents &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/mattliu-mygit/whooper"><b>Whooper</b></a> · PR reviews drafted by agents</sub>
+      <br /><br />
+      <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="49%" alt="Ditto: Solid 2 UI for agent apps" src="assets/ditto.webp"></a>
+      <br /><sub><a href="https://github.com/mattliu-mygit/solid-ditto"><b>Ditto</b></a> · Solid 2 UI for agent apps</sub>
     </td>
   </tr>
   <tr>
