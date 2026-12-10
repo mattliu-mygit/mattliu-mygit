@@ -8,14 +8,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://mliu.vercel.app"><img width="32%" alt="mliu.vercel.app: my corner of the internet, as a constellation" src="assets/mliu-home-tile.webp"></a>
-      <a href="https://github.com/mattliu-mygit/Golem"><img width="32%" alt="Golem: turns "which prompt is better?" into experiments with error bars" src="assets/golem-tile.webp"></a>
-      <a href="https://github.com/mattliu-mygit/prompting-time"><img width="32%" alt="Prompting Time: every coding agent, one inbox" src="assets/prompting-time-tile.webp"></a>
-      <br /><sub><a href="https://mliu.vercel.app"><b>mliu.vercel.app</b></a>: my corner of the internet, as a constellation &nbsp;·&nbsp; <a href="https://github.com/mattliu-mygit/Golem"><b>Golem</b></a>: turns "which prompt is better?" into experiments with error bars &nbsp;·&nbsp; <a href="https://github.com/mattliu-mygit/prompting-time"><b>Prompting Time</b></a>: every coding agent, one inbox</sub>
+      <a href="https://mliu.vercel.app"><img width="32%" alt="mliu.vercel.app: my corner of the internet, as a constellation" src="assets/mliu-home-card.webp"></a>
+      <a href="https://github.com/mattliu-mygit/Golem"><img width="32%" alt="Golem: turns "which prompt is better?" into experiments with error bars" src="assets/golem-card.webp"></a>
+      <a href="https://github.com/mattliu-mygit/prompting-time"><img width="32%" alt="Prompting Time: every coding agent, one inbox" src="assets/prompting-time-card.webp"></a>
       <br /><br />
-      <a href="https://github.com/mattliu-mygit/whooper"><img width="32%" alt="Whooper: an agent drafts your PR reviews; you hit submit" src="assets/whooper-tile.webp"></a>
-      <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="32%" alt="Ditto: drop-in Solid UI for agent apps, charts included" src="assets/ditto-tile.webp"></a>
-      <br /><sub><a href="https://github.com/mattliu-mygit/whooper"><b>Whooper</b></a>: an agent drafts your PR reviews; you hit submit &nbsp;·&nbsp; <a href="https://github.com/mattliu-mygit/solid-ditto"><b>Ditto</b></a>: drop-in Solid UI for agent apps, charts included</sub>
+      <a href="https://github.com/mattliu-mygit/whooper"><img width="32%" alt="Whooper: an agent drafts your PR reviews; you hit submit" src="assets/whooper-card.webp"></a>
+      <a href="https://github.com/mattliu-mygit/solid-ditto"><img width="32%" alt="Ditto: drop-in Solid UI for agent apps, charts included" src="assets/ditto-card.webp"></a>
     </td>
   </tr>
   <tr>
