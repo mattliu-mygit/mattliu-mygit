@@ -32,12 +32,6 @@
   </tr>
   <tr>
     <td>
-      <b>ml / observability</b><br />
-      <img src="https://img.shields.io/badge/-AWS%20SageMaker-111?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/> <img src="https://img.shields.io/badge/-W%26B%20Weave-111?style=flat-square&logo=weightsandbiases&logoColor=FFBE00"/> <img src="https://img.shields.io/badge/-OpenTelemetry-111?style=flat-square&logo=opentelemetry&logoColor=F5A800"/>
-    </td>
-  </tr>
-  <tr>
-    <td>
       <b>infra / data</b><br />
       <img src="https://img.shields.io/badge/-AWS-111?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/> <img src="https://img.shields.io/badge/-Kubernetes-111?style=flat-square&logo=kubernetes&logoColor=326CE5"/> <img src="https://img.shields.io/badge/-ClickHouse-111?style=flat-square&logo=clickhouse&logoColor=FFCC01"/> <img src="https://img.shields.io/badge/-MySQL-111?style=flat-square&logo=mysql&logoColor=4479A1"/> <img src="https://img.shields.io/badge/-MongoDB-111?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/-SQLite-111?style=flat-square&logo=sqlite&logoColor=0F80CC"/> <img src="https://img.shields.io/badge/-Vercel-111?style=flat-square&logo=vercel&logoColor=ffffff"/>
     </td>
