@@ -8,13 +8,7 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://mliu.vercel.app"><img width="32%" alt="mliu.vercel.app: my corner of the internet, as a constellation" src="assets/mliu-home-card.webp"></a>
-      <a href="https://github.com/mattliu-mygit/Golem"><img width="32%" alt="Golem: turns &quot;which prompt is better?&quot; into experiments with error bars" src="assets/golem-card.webp"></a>
-      <a href="https://github.com/mattliu-mygit/prompting-time"><img width="32%" alt="Prompting Time: every coding agent, one inbox" src="assets/prompting-time-card.webp"></a>
-      <br /><br />
-      <a href="https://github.com/mattliu-mygit/wooper"><img width="32%" alt="Wooper: an agent drafts your PR reviews; you hit submit" src="assets/wooper-card.webp"></a>
-      <a href="https://github.com/mattliu-mygit/rust-eevee"><img width="32%" alt="eevee + Ditto: the building blocks for any agentic app" src="assets/eevee-ditto-card.webp"></a>
-      <a href="https://github.com/mattliu-mygit/trubbish"><img width="32%" alt="Trubbish: what's eating your disk, and what's safe to delete" src="assets/trubbish-card.webp"></a>
+      <a href="https://mliu.vercel.app"><img width="48%" alt="mliu.vercel.app: my corner of the internet, as a constellation" src="assets/mliu-home-card.webp"></a>
     </td>
   </tr>
   <tr>
